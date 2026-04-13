@@ -1,0 +1,9 @@
+*.p8
+node_modules/
+~$*
+generate_apple_secret.mjs
+app.json
+eas.json
+package.json
+package-lock.json
+supabase/
